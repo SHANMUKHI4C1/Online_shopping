@@ -1,0 +1,6 @@
+{
+  "name": "CARRYWORKS",
+  "description": "CARRYWORKS Studio — Search, filter, and explore weatherproof carry packs, aluminum desk trays, merino sleeves, and everyday carry goods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

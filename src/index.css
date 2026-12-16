@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #D97706;
+  --color-light-primary: #005D42;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #047857;
+  --color-light-on-primary-container: #9FFDD3;
+  --color-light-secondary: #446556;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #C3E8D4;
+  --color-light-on-secondary-container: #486A5A;
+  --color-light-tertiary: #7D4200;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #A05600;
+  --color-light-on-tertiary-container: #FFE5D3;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F6FBF5;
+  --color-light-on-background: #181D1A;
+  --color-light-surface: #F6FBF5;
+  --color-light-surface-dim: #D7DBD6;
+  --color-light-surface-bright: #F6FBF5;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F0F5F0;
+  --color-light-surface-container: #EBEFEA;
+  --color-light-surface-container-high: #E5E9E4;
+  --color-light-surface-container-highest: #DFE4DF;
+  --color-light-on-surface: #181D1A;
+  --color-light-surface-variant: #D9E5DD;
+  --color-light-on-surface-variant: #3E4943;
+  --color-light-outline: #6E7A73;
+  --color-light-outline-variant: #BDC9C1;
+  --color-light-inverse-surface: #2C322E;
+  --color-light-inverse-on-surface: #EDF2ED;
+  --color-light-inverse-primary: #7BD8B1;
+
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-headline: "Bricolage Grotesque", sans-serif;
+  --font-title: "Manrope", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+  --font-mono: "Fira Code", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+}
